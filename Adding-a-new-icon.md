@@ -6,7 +6,7 @@ This theme uses a custom icon font made using [Icomoon](https://icomoon.io/), if
 * Select the file `jsonresume-theme-elegant/assets/icomoon/selection.json`
 * **Load** the newly created project
 * Add your new icon(As much as possible prefer to pick the icon from **Font Awesome** pack)
-* Click **Generate Font** > **Download** (under the directory `jsonresume-theme-elegant/assets/`
+* Click **Generate Font** > **Download** (under the directory `jsonresume-theme-elegant/assets/`)
 * Delete the previous `icomoon` directory, extract the newly downloaded zip file & then delete the zip file
 
 Create a pull request with these changes. 
